@@ -36,8 +36,8 @@ Unlike fully autonomous systems, GravityBot operates as a powerful assistant, ex
 | Component | Integrated Technology |
 | :--- | :--- |
 | **Core Languages** | Node.js / Python / C++ |
-| **AI Intelligence** | Google Gemini API & Anthropic Claude |
-| **IDE Support** | Google Antigravity, Amazon Kiro, Codex |
+| **AI Intelligence** | Google Gemini, Anthropic Claude, OpenAI ChatGPT |
+| **IDE Support** | Google Antigravity, Amazon Kiro, OpenAI Codex |
 | **Platform** | GitHub Actions & Webhooks |
 | **Organization** | [Zane Authors](https://www.google.com/search?q=https://github.com/Zane-Authors) |
 
