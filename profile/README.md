@@ -11,8 +11,8 @@ Unlike fully autonomous systems, GravityBot operates as a powerful assistant, ex
 ## 🚀 Key Capabilities
 
   * **🛠 Request-Driven Execution:** Automates code updates, commit management, and branch merging based on specific instructions from team members.
-  * **🌐 Multi-IDE Integration:** Supports seamless workflows across modern development environments including **Google Antigravity**, **Amazon Kiro**, and **ByteDance Trae**.
-  * **🧠 Multi-Model AI:** Leverages the combined intelligence of **Google Gemini** and **Anthropic Claude** for code assistance, logic validation, and data optimization.
+  * **🌐 Multi-IDE Integration:** Supports seamless workflows across modern development environments including **Google Antigravity**, **Amazon Kiro**, and **OpenAI Codex**.
+  * **🧠 Multi-Model AI:** Leverages the combined intelligence of **Google Gemini**, **Anthropic Claude**, **OpenAI ChatGPT** for code assistance, logic validation, and data optimization.
   * **🏗 Ecosystem Scaffolding:** Serves as the core engine for CI/CD, deployment, and maintenance of flagship Zane Authors projects like LanChi and Zane V8.
 
 -----
